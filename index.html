@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">TECH STORE</a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#" class="nav__link">Início</a>
+        <a href="#produtos" class="nav__link nav__link--active">Produtos</a>
+        <a href="#contato" class="nav__link">Contato</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#carrinho" class="cart-btn" aria-label="Carrinho de compras">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-btn__badge">0</span>
+        </a>
+        <a href="#conta" class="profile-btn" aria-label="Perfil">
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero container">
+      <span class="hero__tag">
+        <i class="fa-solid fa-circle"></i> CATÁLOGO 2026
+      </span>
+      <h1 class="hero__title">Tecnologia para o seu dia a dia</h1>
+      <p class="hero__subtitle">Confira nossa seleção de produtos</p>
+    </section>
+
+    <section id="produtos" class="catalog container" aria-label="Vitrine de produtos">
+      <div class="product-grid">
+
+        <!-- Card 1 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="./images/headset.png" alt="Headset Gamer" class="product-card__img">
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">ÁUDIO &amp; COMUNICAÇÃO</span>
+            <h2 class="product-card__title">Headset Gamer</h2>
+            <p class="product-card__desc">Áudio imersivo de alta fidelidade e microfone com cancelamento de ruído.</p>
+
+            <div class="product-card__footer">
+              <div class="product-card__price-row">
+                <span class="product-card__price-label">Preço à vista</span>
+                <strong class="product-card__price">R$ 199,90</strong>
+              </div>
+              <a href="#" class="btn-primary">
+                Ver produto <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="images/keyboard.png" alt="Teclado Mecânico" class="product-card__img">
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">PERIFÉRICOS</span>
+            <h2 class="product-card__title">Teclado Mecânico</h2>
+            <p class="product-card__desc">Switches táteis de alta precisão com retroiluminação e teclas ergonômicas.</p>
+
+            <div class="product-card__footer">
+              <div class="product-card__price-row">
+                <span class="product-card__price-label">Preço à vista</span>
+                <strong class="product-card__price">R$ 249,90</strong>
+              </div>
+              <a href="#" class="btn-primary">
+                Ver produto <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="images/mouse.png" alt="Mouse Gamer" class="product-card__img">
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">PERIFÉRICOS</span>
+            <h2 class="product-card__title">Mouse Gamer</h2>
+            <p class="product-card__desc">Sensor óptico de alta resolução com design anatômico e ajuste de DPI.</p>
+
+            <div class="product-card__footer">
+              <div class="product-card__price-row">
+                <span class="product-card__price-label">Preço à vista</span>
+                <strong class="product-card__price">R$ 129,90</strong>
+              </div>
+              <a href="#" class="btn-primary">
+                Ver produto <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="images/monitor (1).png" alt="Monitor Full HD" class="product-card__img">
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">VÍDEO &amp; DISPLAYS</span>
+            <h2 class="product-card__title">Monitor Full HD</h2>
+            <p class="product-card__desc">Tela ultra fina de 24 polegadas com taxa de atualização de 144Hz e cores vibrantes.</p>
+
+            <div class="product-card__footer">
+              <div class="product-card__price-row">
+                <span class="product-card__price-label">Preço à vista</span>
+                <strong class="product-card__price">R$ 899,90</strong>
+              </div>
+              <a href="#" class="btn-primary">
+                Ver produto <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="images/controller.png" alt="Controle sem fio" class="product-card__img">
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">ACESSÓRIOS GAMER</span>
+            <h2 class="product-card__title">Controle sem fio</h2>
+            <p class="product-card__desc">Conexão wireless de baixa latência, empunhadura texturizada e bateria duradoura.</p>
+
+            <div class="product-card__footer">
+              <div class="product-card__price-row">
+                <span class="product-card__price-label">Preço à vista</span>
+                <strong class="product-card__price">R$ 299,90</strong>
+              </div>
+              <a href="#" class="btn-primary">
+                Ver produto <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="images/webcam.png" alt="Webcam HD" class="product-card__img">
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">STREAMING &amp; TRABALHO</span>
+            <h2 class="product-card__title">Webcam HD</h2>
+            <p class="product-card__desc">Resolução cristalina com foco automático e clipe flexível multi-ângulo.</p>
+
+            <div class="product-card__footer">
+              <div class="product-card__price-row">
+                <span class="product-card__price-label">Preço à vista</span>
+                <strong class="product-card__price">R$ 179,90</strong>
+              </div>
+              <a href="#" class="btn-primary">
+                Ver produto <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="benefits container" aria-label="Benefícios">
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-card__icon">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <div class="benefit-card__content">
+            <h3 class="benefit-card__title">Entrega Expressa</h3>
+            <p class="benefit-card__desc">Receba seus produtos em até 48 horas úteis.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-card__icon">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div class="benefit-card__content">
+            <h3 class="benefit-card__title">Garantia Oficial</h3>
+            <p class="benefit-card__desc">12 meses de garantia direto com o fabricante.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-card__icon">
+            <i class="fa-regular fa-credit-card"></i>
+          </div>
+          <div class="benefit-card__content">
+            <h3 class="benefit-card__title">Parcelamento Fácil</h3>
+            <p class="benefit-card__desc">Em até 10x sem juros no cartão de crédito.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="footer">
+    <div class="container">
+      <p class="footer__text">&copy; 2026 TECH STORE — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
